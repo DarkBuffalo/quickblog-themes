@@ -1,1 +1,12 @@
-{{:include partials/page.html}}
+<!doctype html>
+<html lang="fr">
+<head>{{:include partials/head.html}}</head>
+<body>
+  {{:include partials/header.html}}
+  <main class="main">
+    <header class="post-header"><h1 class="post-title">{{title}}</h1></header>
+    {{contents}}
+  </main>
+  {{:include partials/footer.html}}
+</body>
+</html>

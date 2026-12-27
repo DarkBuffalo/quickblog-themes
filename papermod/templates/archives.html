@@ -1,1 +1,20 @@
-{{:include partials/page.html}}
+<!doctype html>
+<html lang="fr">
+<head>{{:include partials/head.html}}</head>
+<body>
+  {{:include partials/header.html}}
+  <main class="main archive-main">
+    <header class="archive-header">
+      <h1>{{title}}</h1>
+      <a class="archive-rss" href="feed.xml" aria-label="Flux RSS" title="Flux RSS">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+          <circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"/>
+          <path d="M4 10a10 10 0 0 1 10 10M4 4a16 16 0 0 1 16 16"/>
+        </svg>
+      </a>
+    </header>
+    {{contents}}
+  </main>
+  {{:include partials/footer.html}}
+</body>
+</html>
