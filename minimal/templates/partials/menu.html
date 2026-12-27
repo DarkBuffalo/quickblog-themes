@@ -1,0 +1,8 @@
+<nav class="site-nav" aria-label="Navigation principale">
+  <a class="site-title" href="{{root}}index.html">{{org-quickblog-title}}</a>
+  <ul>
+    {{:each (org-quickblog-template-navigation root)}}
+      {{:include navigation-link.html}}
+    {{:endeach}}
+  </ul>
+</nav>
