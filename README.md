@@ -60,3 +60,8 @@ Le menu de minimal parcourt les liens configurés avec `org-quickblog-template-n
 Les fichiers du blog ont priorité sur ceux du thème à chemin relatif identique. Pour modifier uniquement le menu, créez `templates/partials/menu.html` dans le blog. Le même principe s'applique aux ressources, par exemple `css/minimal.css`.
 
 Si des modèles locaux existent déjà, ils restent prioritaires lors du changement de thème. Sauvegardez et déplacez ceux que vous souhaitez remplacer. Quickblog reconstruit le site après une modification du thème. Une reconstruction peut aussi être forcée avec `C-u M-x org-quickblog-publish`.
+
+## PaperMod
+
+Le thème [papermod](papermod/README.md) adapte les cartes et les couleurs de Hugo PaperMod à Quickblog.
+Sélectionnez-le avec (setq org-quickblog-theme 'papermod).
