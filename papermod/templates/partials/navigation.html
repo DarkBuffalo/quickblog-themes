@@ -4,12 +4,5 @@
   {{:each (org-quickblog-template-navigation root)}}
     <a href="{{(plist-get item :url)}}">{{(plist-get item :title)}}</a>
   {{:endeach}}
-  <button type="button" data-qb-search>Recherche</button>
-  <label>Thème
-    <select data-qb-theme>
-      <option value="system">Système</option>
-      <option value="light">Clair</option>
-      <option value="dark">Sombre</option>
-    </select>
-  </label>
+  <a href="{{root}}{{(org-quickblog--output-name "search.html")}}">Recherche</a>
 </nav>

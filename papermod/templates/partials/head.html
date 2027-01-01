@@ -1,4 +1,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  (() => {
+    let theme = "system";
+    try { theme = localStorage.getItem("quickblog-theme") || theme; } catch (_) {}
+    document.documentElement.dataset.qbTheme = theme;
+  })();
+</script>
 <title>{{title}}</title>
 <link rel="stylesheet" href="{{root}}css/papermod.css">

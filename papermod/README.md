@@ -21,6 +21,11 @@ L’accueil affiche le contenu de `index.org` puis jusqu’à dix articles publi
 
 Le thème reprend la largeur de lecture, les cartes arrondies et les couleurs claires et sombres de PaperMod. La navigation et le sélecteur de thème utilisent les fonctions de Quickblog. Les archives et les tags utilisent un modèle commun.
 
+Le bouton soleil/lune change le thème. Le raccourci `Alt+T` fait de même et
+le choix est mémorisé dans le navigateur. Sans choix enregistré, le thème suit
+le système. Le lien Recherche ouvre la page de recherche des articles.
+`Ctrl+K` ou `Cmd+K` ouvre aussi la recherche rapide.
+
 La langue des pages est définie par `lang="fr"` dans les modèles. Pour la modifier, adaptez les fichiers HTML du thème ou surchargez-les dans le dossier `templates/` du blog.
 
 ## En-tête des articles
