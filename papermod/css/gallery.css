@@ -1,0 +1,14 @@
+/* Gallery details using the PaperMod palette. */
+.qb-gallery-card {
+  color: var(--primary);
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.qb-gallery-card:hover { border-color: var(--secondary); }
+.qb-gallery-card small { color: var(--secondary); opacity: 1; }
+.qb-gallery-photo:focus-visible,
+.qb-gallery-card:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
