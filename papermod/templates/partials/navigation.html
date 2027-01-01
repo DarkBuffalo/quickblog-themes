@@ -1,0 +1,15 @@
+<nav class="quickblog-navigation" aria-label="Navigation principale"
+     data-qb-index="{{(org-quickblog--output-name "search-index.json")}}"
+     data-qb-version="{{(org-quickblog--output-name "build-version.txt")}}">
+  {{:each (org-quickblog-template-navigation root)}}
+    <a href="{{(plist-get item :url)}}">{{(plist-get item :title)}}</a>
+  {{:endeach}}
+  <button type="button" data-qb-search>Recherche</button>
+  <label>Thème
+    <select data-qb-theme>
+      <option value="system">Système</option>
+      <option value="light">Clair</option>
+      <option value="dark">Sombre</option>
+    </select>
+  </label>
+</nav>

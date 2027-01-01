@@ -6,8 +6,9 @@
   <main class="main">
     <article class="post-single">
       <header class="post-header">
+        {{(org-quickblog-post-breadcrumbs root)}}
         <h1 class="post-title">{{title}}</h1>
-        {{:if date}}<div class="post-meta">{{format-time-string "%d/%m/%Y" date}}</div>{{:endif}}
+        <div class="post-meta">{{(org-quickblog-post-metadata input-file date)}}</div>
       </header>
       <div class="post-content">{{contents}}</div>
     </article>

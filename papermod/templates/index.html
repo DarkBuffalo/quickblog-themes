@@ -1,13 +1,19 @@
 <!doctype html>
 <html lang="fr">
 <head>{{:include partials/head.html}}</head>
+
 <body>
   {{:include partials/header.html}}
+
   <main class="main">
     <div class="home-info">{{contents}}</div>
+
+    {{:if (not (equal org-quickblog-recent-posts-limit 0))}}
     <section class="recent-posts" aria-labelledby="recent-title">
+
       <h2 id="recent-title">Articles récents</h2>
-      {{:each (seq-take (sort (cl-remove-if (lambda (p) (plist-get p :draft)) (mapcar #'org-quickblog--parse-post (org-publish-get-base-files (assoc "org-quickblog-posts" org-publish-project-alist)))) (lambda (a b) (time-less-p (org-quickblog--index-date b) (org-quickblog--index-date a)))) 10)}}
+      {{:each (org-quickblog-recent-posts)}}
+
       <article class="post-entry">
         <h3><a href="{{(org-quickblog--post-url-path (plist-get item :file))}}">{{(org-quickblog--escape (or (plist-get item :title) (file-name-base (plist-get item :file))))}}</a></h3>
         <div class="entry-content">{{(org-quickblog--escape (or (plist-get item :description) ""))}}</div>
@@ -15,6 +21,8 @@
       </article>
       {{:endeach}}
     </section>
+    {{:endif}}
+
   </main>
   {{:include partials/footer.html}}
 </body>
